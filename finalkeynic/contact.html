@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Dr.Nop Clinic อุดรธานี</title>
+<meta name="description" content="นัดหมายปรึกษาฟรี Dr.Nop Clinic อุดรธานี">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ เมนูบน (Navbar) — ใช้เหมือนกันทุกหน้า ============
+     ถ้าแก้เมนู ต้องแก้ครบทั้ง 5 ไฟล์ (index/about/services/articles/contact)
+     class="on" คือหน้าที่กำลังเปิดอยู่ (ไฮไลต์สีทอง) -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">DR.NOP<small>CLINIC</small></a>
+    <ul id="menu"><li><a href="index.html">หน้าหลัก</a></li><li><a href="about.html">เกี่ยวกับเรา</a></li><li><a href="services.html">บริการของเรา</a></li><li><a href="articles.html">สาระน่ารู้</a></li><li><a href="contact.html" class=on>ติดต่อ</a></li></ul>
+    <a class="tel" href="tel:0950767832">โทร 095-076-7832</a>
+    <a class="btn gold" href="contact.html">นัดหมาย / ปรึกษา</a>
+    <button class="burger" aria-label="เปิดเมนู" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- ============ ติดต่อ: การ์ดกึ่งกลางตามแบบอ้างอิง ============
+     รูปด้านบน images/contact-doctor.jpg (ตัดจากรูปอ้างอิง) — ถ้ามีรูปความละเอียดสูงกว่า ให้ทับด้วยชื่อเดิม
+     LINE: แก้ลิงก์ให้ตรงกับบัญชีจริงได้ที่ปุ่ม LINE ด้านล่าง -->
+<section class="contact-sec" id="contact">
+  <div class="wrap">
+    <h2>ติดต่อเรา</h2>
+    <p class="sub">นัดหมายปรึกษาฟรี ไม่มีค่าใช้จ่าย</p>
+
+    <div class="cc">
+      <div class="cc-photo"><img src="images/contact-doctor.jpg" alt="หมอนพ ที่ Dr.Nop Clinic"></div>
+      <h3>Dr.nop clinic</h3>
+      <div class="prov">อุดรธานี</div>
+      <hr>
+      <ul class="cc-list">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <span>200 ถนนนายพาส อำเภอเมืองอุดรธานี<br>จังหวัดอุดรธานี 41000</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span>เปิดบริการทุกวัน เวลา 09:00–18:00 น.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          <span><a href="tel:0950767832">095-076-7832</a> , <a href="tel:042110145">042-110-145</a></span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.2 1c-.1.3-.2 1.1 1 .6s6.3-3.7 8.6-6.3C22 14.2 22 12.6 22 11c0-4.4-4.5-8-10-8z"/></svg>
+          <span><a href="https://line.me/R/ti/p/@dr.nopclinicud" target="_blank" rel="noopener">@dr.nopclinicud</a></span>
+        </li>
+      </ul>
+      <div class="cc-actions">
+        <a class="btn gold" href="https://maps.app.goo.gl/e38SL2p8bkujwWBP6" target="_blank" rel="noopener">ดูแผนที่ &gt;</a>
+        <a class="btn ghost" href="https://www.facebook.com/dr.nopclinicUD/?rdid=SZukanAqfhPsu4wA" target="_blank" rel="noopener">สอบถามทาง Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo" style="color:#fff">DR.NOP<small>CLINIC</small></div>
+      <p style="margin-top:10px">Science · Art · Confidence<br>สวยอย่างมั่นใจ ในแบบที่เป็นคุณ</p>
+    </div>
+    <div><h4>บริการของเรา</h4><a href="services.html">เสริมจมูก</a><a href="services.html">แก้จมูก</a><a href="services.html">เสริมคาง</a><a href="index.html#packages">แพ็กเกจทั้งหมด</a></div>
+    <div><h4>คลินิก</h4><a href="about.html">เกี่ยวกับเรา</a><a href="about.html">ทีมแพทย์</a><a href="index.html#results">รีวิว</a><a href="articles.html">บทความ</a></div>
+    <div><h4>ติดตามเรา</h4><a href="https://www.facebook.com/dr.nopclinicUD/?rdid=SZukanAqfhPsu4wA">Facebook</a><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></div>
+    <div class="copy">© Dr.Nop Clinic · 200 ถนนนายพาส อ.เมืองอุดรธานี · โทร 095-076-7832</div>
+  </div>
+</footer>
+
+</body>
+</html>

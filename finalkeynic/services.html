@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>บริการของเรา | Dr.Nop Clinic อุดรธานี</title>
+<meta name="description" content="เสริมจมูก แก้จมูก เสริมคาง ราคาและเทคนิค">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ เมนูบน (Navbar) — ใช้เหมือนกันทุกหน้า ============
+     ถ้าแก้เมนู ต้องแก้ครบทั้ง 5 ไฟล์ (index/about/services/articles/contact)
+     class="on" คือหน้าที่กำลังเปิดอยู่ (ไฮไลต์สีทอง)
+     โลโก้จริง: แทนที่ข้อความใน <a class="logo"> ด้วย <img src="logo.png" height="40"> -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">DR.NOP<small>CLINIC</small></a>
+    <ul id="menu"><li><a href="index.html">หน้าหลัก</a></li><li><a href="about.html">เกี่ยวกับเรา</a></li><li><a href="services.html" class=on>บริการของเรา</a></li><li><a href="articles.html">สาระน่ารู้</a></li><li><a href="contact.html">ติดต่อ</a></li></ul>
+    <a class="tel" href="tel:0950767832">โทร 095-076-7832</a>
+    <a class="btn gold" href="contact.html">นัดหมาย / ปรึกษา</a>
+    <button class="burger" aria-label="เปิดเมนู" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- ============ 5) บริการของเรา ============
+     แยกเป็น 3 กลุ่ม: บริการหลัก / จมูก (ตามวัสดุรองปลาย) / คาง
+     ราคาตามไฟล์ หน้า 7-8  📷 รูปรีวิวผลงานแต่ละการ์ดใส่ใน .ph
+     กดที่การ์ดเพื่อเปิดป๊อปอัพรายละเอียด (สคริปต์ท้ายไฟล์) ในป๊อปอัพมีปุ่มไปหน้าติดต่อ -->
+<section id="services" style="background:#fff">
+  <div class="wrap">
+    <h2>บริการของเรา</h2>
+    <p class="sub">เสริม/แก้จมูก รองปลายด้วยเนื้อเยื่อเทียม หลังหู หรือก้นกบ · Semi open · เสริมคางแผลนอก/แผลใน<br>แตะที่บริการเพื่อดูรายละเอียด</p>
+
+    <h3 class="group">บริการหลัก</h3>
+    <div class="svc">
+      <div class="card"><div class="ph"><img src="images/008.jpg" alt="เสริมจมูกใหม่"></div><div class="card-b">
+        <h3>เสริมจมูกใหม่</h3><p>ความสวยที่ลงตัว เริ่มจากการเลือกทรงจมูกที่เหมาะกับตัวเอง</p>
+        <div class="pr"><small>เริ่มต้น </small>12,900.-</div></div></div>
+      <div class="card"><div class="ph"><img src="images/013.jpg" alt="แก้จมูก"></div><div class="card-b">
+        <h3>แก้จมูก</h3><p>ไม่ต้องตามเทรนด์จนลืมความเป็นตัวเอง มาออกแบบจมูกที่ใช่ไปด้วยกัน</p>
+        <div class="pr"><small>เริ่มต้น </small>18,900.-</div></div></div>
+      <div class="card"><div class="ph"><img src="images/009.jpg" alt="เสริมคาง"></div><div class="card-b">
+        <h3>เสริมคาง</h3><p>เติมความมั่นใจให้ใบหน้า ด้วยคางทรงสวยที่เหมาะกับคุณ</p>
+        <div class="pr"><small>เริ่มต้น </small>12,900.-</div></div></div>
+    </div>
+
+    <h3 class="group">จมูก: ซิลิโคนเนื้อนิ่มบิดได้ แยกตามวัสดุรองปลาย</h3>
+    <div class="svc">
+      <div class="card"><div class="ph"><img src="images/010.jpg" alt="เสริมจมูกใหม่"></div><div class="card-b">
+        <h3>เสริมจมูกใหม่</h3><p>ซิลิโคนเนื้อนิ่มบิดได้ · รองปลายเนื้อเยื่อเทียม</p>
+        <div class="pr">18,900.-</div></div></div>
+      <div class="card"><div class="ph"><img src="images/005.jpg" alt="เสริมจมูกใหม่"></div><div class="card-b">
+        <h3>เสริมจมูกใหม่</h3><p>ซิลิโคนเนื้อนิ่มบิดได้ · รองปลายเนื้อเยื่อหลังหู</p>
+        <div class="pr">22,900.-</div></div></div>
+      <div class="card"><div class="ph"><img src="images/012.jpg" alt="เสริมจมูกใหม่"></div><div class="card-b">
+        <h3>เสริมจมูกใหม่</h3><p>ซิลิโคนเนื้อนิ่มบิดได้ · รองปลายเนื้อเยื่อก้นกบ</p>
+        <div class="pr">30,900.-</div></div></div>
+      <div class="card"><div class="ph"><img src="images/014.jpg" alt="แก้จมูก"></div><div class="card-b">
+        <h3>แก้จมูก</h3><p>ซิลิโคนเนื้อนิ่มบิดได้ · รองปลายเนื้อเยื่อหลังหู</p>
+        <div class="pr">28,900.-</div></div></div>
+      <div class="card"><div class="ph"><img src="images/015.jpg" alt="แก้จมูก"></div><div class="card-b">
+        <h3>แก้จมูก</h3><p>ซิลิโคนเนื้อนิ่มบิดได้ · รองปลายเนื้อเยื่อก้นกบ</p>
+        <div class="pr">36,900.-</div></div></div>
+    </div>
+
+    <h3 class="group">คาง</h3>
+    <div class="svc">
+      <div class="card"><div class="ph"><img src="images/006.jpg" alt="เสริมคางแผลนอก"></div><div class="card-b">
+        <h3>เสริมคางแผลนอก</h3><p>คางทรงสวยที่เหมาะกับคุณ</p>
+        <div class="pr">12,990.-</div></div></div>
+      <div class="card"><div class="ph"><img src="images/007.jpg" alt="เสริมคางแผลใน"></div><div class="card-b">
+        <h3>เสริมคางแผลใน</h3><p>คางสวยรับใบหน้า</p>
+        <div class="pr">15,990.-</div></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- แถบชวนนัดหมาย: ปุ่มพาไปหน้าติดต่อ (ซ่อนในหน้าติดต่อ) -->
+<div class="cta"><div class="wrap">
+  <div><h3>พร้อมเปลี่ยนคุณให้สวยมั่นใจ</h3><p>นัดหมายปรึกษาฟรี ไม่มีค่าใช้จ่าย</p></div>
+  <a class="btn gold" href="contact.html">นัดหมายปรึกษา</a>
+</div></div>
+
+<!-- ============ 10) ท้ายเว็บ (Footer) ============
+     สรุปเมนู + ข้อมูลติดต่อ + โซเชียล (แก้ href เป็นลิงก์จริง: Facebook, Instagram, TikTok, YouTube) -->
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo" style="color:#fff">DR.NOP<small>CLINIC</small></div>
+      <p style="margin-top:10px">Science · Art · Confidence<br>สวยอย่างมั่นใจ ในแบบที่เป็นคุณ</p>
+    </div>
+    <div><h4>บริการของเรา</h4><a href="services.html">เสริมจมูก</a><a href="services.html">แก้จมูก</a><a href="services.html">เสริมคาง</a><a href="index.html#packages">แพ็กเกจทั้งหมด</a></div>
+    <div><h4>คลินิก</h4><a href="about.html">เกี่ยวกับเรา</a><a href="about.html">ทีมแพทย์</a><a href="index.html#results">รีวิว</a><a href="articles.html">บทความ</a></div>
+    <div><h4>ติดตามเรา</h4><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></div>
+    <div class="copy">© Dr.Nop Clinic · 200 ถนนนายพาส อ.เมืองอุดรธานี · โทร 095-076-7832</div>
+  </div>
+</footer>
+
+
+<!-- ป๊อปอัพรายละเอียดบริการ: กดการ์ดแล้วเปิด กดปุ่ม "นัดหมายปรึกษา" เพื่อไปหน้าติดต่อ -->
+<dialog class="pop" id="pop" aria-labelledby="pop-title">
+  <button class="pop-close" type="button" aria-label="ปิด" id="pop-x">×</button>
+  <div class="pop-img"><img id="pop-img" src="" alt=""></div>
+  <div class="pop-b">
+    <h3 id="pop-title"></h3>
+    <p id="pop-desc"></p>
+    <div class="pr" id="pop-price"></div>
+    <a class="btn gold" href="contact.html">นัดหมายปรึกษา</a>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var dlg=document.getElementById('pop');
+  function open(card){
+    var img=card.querySelector('img');
+    var pi=document.getElementById('pop-img');
+    pi.src=img.getAttribute('src'); pi.alt=img.getAttribute('alt')||'';
+    document.getElementById('pop-title').textContent=card.querySelector('h3').textContent;
+    document.getElementById('pop-desc').textContent=card.querySelector('p').textContent;
+    document.getElementById('pop-price').innerHTML=card.querySelector('.pr').innerHTML;
+    dlg.showModal();
+  }
+  document.querySelectorAll('.card').forEach(function(c){
+    c.tabIndex=0; c.setAttribute('role','button');
+    c.addEventListener('click',function(){open(c)});
+    c.addEventListener('keydown',function(e){
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();open(c)}
+    });
+  });
+  document.getElementById('pop-x').addEventListener('click',function(){dlg.close()});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+})();
+</script>
+
+</body>
+</html>

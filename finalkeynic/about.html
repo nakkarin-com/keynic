@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เกี่ยวกับเรา | Dr.Nop Clinic อุดรธานี</title>
+<meta name="description" content="ทีมแพทย์และ 5 เหตุผลที่ควรทำจมูกกับหมอนพ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ เมนูบน (Navbar) — ใช้เหมือนกันทุกหน้า ============
+     ถ้าแก้เมนู ต้องแก้ครบทั้ง 5 ไฟล์ (index/about/services/articles/contact)
+     class="on" คือหน้าที่กำลังเปิดอยู่ (ไฮไลต์สีทอง)
+     โลโก้จริง: แทนที่ข้อความใน <a class="logo"> ด้วย <img src="logo.png" height="40"> -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html">DR.NOP<small>CLINIC</small></a>
+    <ul id="menu"><li><a href="index.html">หน้าหลัก</a></li><li><a href="about.html" class=on>เกี่ยวกับเรา</a></li><li><a href="services.html">บริการของเรา</a></li><li><a href="articles.html">สาระน่ารู้</a></li><li><a href="contact.html">ติดต่อ</a></li></ul>
+    <a class="tel" href="tel:0950767832">โทร 095-076-7832</a>
+    <a class="btn gold" href="contact.html">นัดหมาย / ปรึกษา</a>
+    <button class="burger" aria-label="เปิดเมนู" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- ============ 4) เกี่ยวกับเรา: ทีมแพทย์ ============
+     แนะนำหมอ 2 ท่าน  📷 รูปหมอ (แนวตั้ง 3:4) ใส่ใน .ph
+     ข้อความแนะนำประวัติ/การศึกษา: ยังไม่มีในไฟล์ ให้แก้ตรง <p> -->
+<section id="about">
+  <div class="wrap">
+    <h2>ออกแบบความมั่นใจในแบบคุณ ที่ Dr.Nop Clinic</h2>
+    <p class="sub">ทีมแพทย์ผู้ดูแลทุกเคสด้วยตัวเอง</p>
+    <div class="docs">
+      <div class="doc">
+        <div class="ph"><img src="images/nop.png" alt="นพ. นพรัตน์ ลอดวิชัย (หมอนพ)"></div>
+        <h3>หมอนพ</h3>
+        <p>NOPPARAT LODWICHAI<br>นพ. นพรัตน์ ลอดวิชัย<br>Dr.Nop clinic<br>ว.40049</p>
+      </div>
+    </div>
+
+    <!-- 5 เหตุผล: ข้อความตามไฟล์ (หน้า 5)
+         📷 ใส่รูปโพสต์ "5 เหตุผลทำไมต้องทำจมูกกับหมอนพ" ที่กราฟิกทำเสร็จใน .ph ด้านขวา -->
+    <div class="why">
+      <div>
+        <h2 style="font-size:26px;margin-bottom:18px">5 เหตุผล ทำไมต้องทำจมูกกับหมอนพ</h2>
+        <ol>
+          <li>ผ่าตัดโดยหมอนพเอง หมอเป็นเจ้าของคลินิกและเป็นผู้ลงมือผ่าตัดด้วยตัวเอง ไม่ใช่หมอวน</li>
+          <li>ดีไซน์และวิเคราะห์โครงสร้างจมูกและสัดส่วนใบหน้า เพื่อเลือกทรงที่เหมาะสม</li>
+          <li>เน้นรูปทรงที่เข้ากับใบหน้า อยู่ในกรอบของความปลอดภัย ไม่ฝืนเนื้อจนเกินไป</li>
+          <li>พูดคุยและวางแผนร่วมกันว่าเทคนิคและวัสดุแบบใดเหมาะกับโครงสร้างของแต่ละบุคคล</li>
+          <li>เป็นการผ่าตัดเล็ก ไม่ต้องดมยาสลบ แค่ฉีดยาชา คนไข้รู้สึกตัวตลอด แต่จะไม่รู้สึกเจ็บ</li>
+        </ol>
+      </div>
+      <!-- <div class="ph"><img src="images/ยยยย.png" alt=""></div> -->
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- แถบชวนนัดหมาย: ปุ่มพาไปหน้าติดต่อ (ซ่อนในหน้าติดต่อ) -->
+<div class="cta"><div class="wrap">
+  <div><h3>พร้อมเปลี่ยนคุณให้สวยมั่นใจ</h3><p>นัดหมายปรึกษาฟรี ไม่มีค่าใช้จ่าย</p></div>
+  <a class="btn gold" href="contact.html">นัดหมายปรึกษา</a>
+</div></div>
+
+<!-- ============ 10) ท้ายเว็บ (Footer) ============
+     สรุปเมนู + ข้อมูลติดต่อ + โซเชียล (แก้ href เป็นลิงก์จริง: Facebook, Instagram, TikTok, YouTube) -->
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo" style="color:#fff">DR.NOP<small>CLINIC</small></div>
+      <p style="margin-top:10px">Science · Art · Confidence<br>สวยอย่างมั่นใจ ในแบบที่เป็นคุณ</p>
+    </div>
+    <div><h4>บริการของเรา</h4><a href="services.html">เสริมจมูก</a><a href="services.html">แก้จมูก</a><a href="services.html">เสริมคาง</a><a href="index.html#packages">แพ็กเกจทั้งหมด</a></div>
+    <div><h4>คลินิก</h4><a href="about.html">เกี่ยวกับเรา</a><a href="about.html">ทีมแพทย์</a><a href="index.html#results">รีวิว</a><a href="articles.html">บทความ</a></div>
+    <div><h4>ติดตามเรา</h4><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></div>
+    <div class="copy">© Dr.Nop Clinic · 200 ถนนนายพาส อ.เมืองอุดรธานี · โทร 095-076-7832</div>
+  </div>
+</footer>
+
+</body>
+</html>
